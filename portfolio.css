@@ -1,0 +1,306 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BASE ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  color: #ffffff;
+}
+
+/* ===== NAVIGATION ===== */
+header {
+  background-color: #000000;
+  border-bottom: 1px solid #ffffff;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  /* La hauteur suit toujours son contenu : rien ne transparaît derrière */
+  z-index: 50;
+  overflow: hidden;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  /* Réserve de la place du bouton de langue à droite, même quand le menu se replie */
+  padding-right: 80px;
+}
+
+nav a {
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ===== CONTENEUR DU BOUTON DE LANGUE (fixe, hors du menu) ===== */
+.lang-container {
+  position: fixed;
+  top: 12px;
+  right: 15px;
+  z-index: 100;
+}
+
+.lang-btn {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: 6px 16px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.lang-btn:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 80px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  border-bottom: 1px solid #ffffff;
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+h2 {
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 26px;
+}
+
+/* ===== ACCUEIL ===== */
+.hero {
+  border-bottom: 1px solid #ffffff;
+}
+
+.hero h1 {
+  font-size: 48px;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.hero .subtitle {
+  font-size: 18px;
+  color: #cccccc;
+  margin-bottom: 30px;
+}
+
+/* ===== BOUTON CV ===== */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border: 2px solid #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* ===== CARTES (compétences / diplômes) ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ffffff;
+  padding: 30px 16px;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  transition: background-color 0.3s, color 0.3s, transform 0.3s;
+  cursor: pointer;
+}
+
+/* Carte cliquable (avec notation) : état ouvert = agrandie */
+.card.open {
+  background-color: #ffffff;
+  color: #000000;
+  transform: scale(1.05);
+}
+
+/* Titre interne des cartes détaillées */
+.card-title {
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+/* Niveau affiché sous la note */
+.card .level {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-top: 12px;
+  color: inherit;
+  opacity: 0.7;
+}
+
+/* ===== NOTATION SUR 5 (points blancs / gris) ===== */
+.rating {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #808080;
+}
+
+.dot.filled {
+  background-color: #ffffff;
+}
+
+/* Sur carte ouverte (fond blanc), on inverse : points pleins = noirs */
+.card.open .dot.filled {
+  background-color: #000000;
+}
+
+/* ===== PARAGRAPHE DE PREUVE (masqué par défaut) ===== */
+.card .details {
+  display: none;
+  max-height: 0;
+  overflow: hidden;
+  font-size: 14px;
+  text-align: left;
+  transition: max-height 0.4s ease, padding 0.4s ease;
+}
+
+.card.open .details {
+  display: block;
+  max-height: 300px;
+  padding-top: 15px;
+}
+
+/* Cartes simples (diplômes) : pas de curseur pointeur utile */
+.cards .card:not([onclick]) {
+  cursor: default;
+}
+
+.cards .card:not([onclick]):hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* ===== CONTACT ===== */
+#contact p {
+  margin: 10px 0;
+}
+
+/* ===== PIED DE PAGE ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  color: #cccccc;
+  border-top: 1px solid #ffffff;
+}
+
+/* ===== RESPONSIVE (grandes tablettes / fenêtres moyennes) ===== */
+@media (max-width: 950px) and (min-width: 751px) {
+  nav {
+    padding: 25px 12px 10px;
+    gap: 16px;
+  }
+
+  nav a {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+}
+
+/* ===== RESPONSIVE (petites largeurs) ===== */
+@media (max-width: 750px) {
+
+  /* Le bouton de langue passe dans le flux du haut sans chevaucher le menu :
+     il devient collé en haut à droite, le menu se replace en dessous */
+  .lang-container {
+    top: 8px;
+    right: 8px;
+  }
+
+  nav {
+    padding: 30px 12px 0;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  header {
+    padding-bottom: 10px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    word-break: break-word;
+  }
+
+  section {
+    padding: 50px 15px;
+  }
+
+  h2 {
+    font-size: 20px;
+    letter-spacing: 2px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    min-width: 0;
+  }
+
+  /* Annule l'agrandissement qui faisait déborder les cartes ouvertes sur mobile */
+  .card.open {
+    transform: none;
+  }
+
+  .card.open .details {
+    max-height: 600px;
+  }
+
+  .btn {
+    display: inline-block;
+    max-width: 90%;
+    word-break: break-word;
+  }
+}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Clément Sabathier-Couffignal</title>
+  <link rel="stylesheet" href="portfolio.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header>
+    <nav>
+      <a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a>
+      <a href="#apropos" data-fr="But du portfolio" data-en="Purpose">But du portfolio</a>
+      <a href="#competences" data-fr="Compétences" data-en="Skills">Compétences</a>
+      <a href="#diplomes" data-fr="Diplômes & Certifications" data-en="Degrees & Certifications">Diplômes & Certifications</a>
+      <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===== BOUTON DE LANGUE (fixe, indépendant du menu) ===== -->
+  <div class="lang-container">
+    <button id="lang-btn" class="lang-btn" onclick="toggleLang()">EN</button>
+  </div>
+
+  <!-- ===== ACCUEIL / NOM ===== -->
+  <section id="accueil" class="hero">
+    <h1>Clément Sabathier-Couffignal</h1>
+    <p class="subtitle" data-fr="Etudiant en BUT Réseau & Télécomunication" data-en="Student in Network & Telecommunications Bachelor's degree">Etudiant en BUT Réseau & Télécomunication</p>
+    <a class="btn" href="cv.pdf" download data-fr="Télécharger mon CV (PDF)" data-en="Download my resume (PDF)">Télécharger mon CV (PDF)</a>
+  </section>
+
+  <!-- ===== BUT DU PORTFOLIO ===== -->
+  <section id="apropos">
+    <h2 data-fr="à la recherche d'une alternance pour la rentrée 2027/2028" data-en="Looking for a work-study position for the 2027/2028 academic year">à la recherche d'une alternance pour la rentrée 2027/2028</h2>
+    <p data-fr="Je suis un étudiant passionné par la protection de données et particulièrement attentionné sur l'éthique.<br />
+      Depuis mon enfance, je suis passionné par l'informatique en commençant par la programmation en Arduino.<br />
+      Puis, j'ai commencé à m'intéresser à la protection de données suite à des piratages de comptes au collège.<br />
+      J'ai commencé par me former avec Hack The Box et TryHackMe, puis après mon baccalauréat général je suis<br />
+      parti étudier en BUT Réseau & Télécommunication pour pouvoir un jour travailler en tant que Pentesteur."
+      data-en="I am a student passionate about data protection and particularly mindful of ethics.<br />
+      Since childhood, I have been passionate about IT, starting with Arduino programming.<br />
+      Then, I began to take an interest in data protection following account hacks in middle school.<br />
+      I first trained with Hack The Box and TryHackMe, then after my high school diploma I went on<br />
+      to study a Network & Telecommunications Bachelor's degree to one day work as a Pentester.">
+      Je suis un étudiant passionné par la protection de données et particulièrement attentionné sur l'éthique.<br />
+      Depuis mon enfance, je suis passionné par l'informatique en commençant par la programmation en Arduino.<br />
+      Puis, j'ai commencé à m'intéresser à la protection de données suite à des piratages de comptes au collège.<br />
+      J'ai commencé par me former avec Hack The Box et TryHackMe, puis après mon baccalauréat général je suis<br />
+      parti étudier en BUT Réseau & Télécommunication pour pouvoir un jour travailler en tant que Pentesteur.
+    </p>
+  </section>
+
+  <!-- ===== COMPETENCES ===== -->
+  <section id="competences">
+    <h2 data-fr="Compétences" data-en="Skills">Compétences</h2>
+    <div class="cards">
+
+      <div class="card" onclick="this.classList.toggle('open')">
+        <div class="card-title" data-fr="Développement web" data-en="Web development">Développement web</div>
+        <div class="rating">
+          <span class="dot filled"></span><span class="dot filled"></span>
+          <span class="dot filled"></span><span class="dot filled"></span>
+          <span class="dot"></span>
+        </div>
+        <span class="level" data-fr="cliquez pour les détails" data-en="click for details">cliquez pour les détails</span>
+        <div class="details">
+          <p data-fr="J'ai réalisé des sites web HTML en seconde pour présenter divers sujets, ainsi qu'un site en PHP avec une gestion de base de données en MySQL, et du CSS." data-en="In high school, I built HTML websites to present various topics, as well as a PHP website with MySQL database management, and CSS styling.">J'ai réalisé des sites web HTML en seconde pour présenter divers sujets, ainsi qu'un site en PHP avec une gestion de base de données en MySQL, et du CSS.</p>
+        </div>
+      </div>
+
+      <div class="card" onclick="this.classList.toggle('open')">
+        <div class="card-title" data-fr="Programmation" data-en="Programming">Programmation</div>
+        <div class="rating">
+          <span class="dot filled"></span><span class="dot filled"></span>
+          <span class="dot filled"></span><span class="dot filled"></span>
+          <span class="dot"></span>
+        </div>
+        <span class="level" data-fr="cliquez pour les détails" data-en="click for details">cliquez pour les détails</span>
+        <div class="details">
+          <p data-fr="J'ai créé divers projets scolaires en Python, comme une gestion de fichiers en POO." data-en="I created various school projects in Python, such as an object-oriented file management system.">J'ai créé divers projets scolaires en Python, comme une gestion de fichiers en POO.</p>
+        </div>
+      </div>
+
+      <div class="card" onclick="this.classList.toggle('open')">
+        <div class="card-title" data-fr="Création de jeux vidéo" data-en="Video game development">Création de jeux vidéo</div>
+        <div class="rating">
+          <span class="dot filled"></span><span class="dot filled"></span>
+          <span class="dot filled"></span><span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <span class="level" data-fr="cliquez pour les détails" data-en="click for details">cliquez pour les détails</span>
+        <div class="details">
+          <p data-fr="J'ai réalisé de petits projets de jeux vidéo à titre personnel, ce qui m'a permis de découvrir les bases des moteurs de jeu comme Unity et Unreal Engine 5, comprendre des langages tels que C# et Blueprint, et gagner un prix d'art pour un mémorial." data-en="I built small personal video game projects, which allowed me to discover the basics of game engines such as Unity and Unreal Engine 5, understand languages such as C# and Blueprint, and win an art prize for a memorial.">J'ai réalisé de petits projets de jeux vidéo à titre personnel, ce qui m'a permis de découvrir les bases des moteurs de jeu comme Unity et Unreal Engine 5, comprendre des langages tels que C# et Blueprint, et gagner un prix d'art pour un mémorial.</p>
+        </div>
+      </div>
+
+      <div class="card" onclick="this.classList.toggle('open')">
+        <div class="card-title" data-fr="Réseau" data-en="Networking">Réseau</div>
+        <div class="rating">
+          <span class="dot filled"></span><span class="dot filled"></span>
+          <span class="dot"></span><span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <span class="level" data-fr="cliquez pour les détails" data-en="click for details">cliquez pour les détails</span>
+        <div class="details">
+          <p data-fr="Dans le cadre de mon BUT Réseau & Télécommunication, j'apprends l'adressage IP, le routage, la commutation et la configuration d'équipements Cisco via des travaux pratiques réguliers." data-en="As part of my Network & Telecommunications Bachelor's degree, I am learning IP addressing, routing, switching and Cisco equipment configuration through regular lab work.">Dans le cadre de mon BUT Réseau & Télécommunication, j'apprends l'adressage IP, le routage, la commutation et la configuration d'équipements Cisco via des travaux pratiques réguliers.</p>
+        </div>
+      </div>
+
+      <div class="card" onclick="this.classList.toggle('open')">
+        <div class="card-title" data-fr="Systèmes" data-en="Systems">Systèmes</div>
+        <div class="rating">
+          <span class="dot filled"></span><span class="dot filled"></span>
+          <span class="dot"></span><span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+        <span class="level" data-fr="cliquez pour les détails" data-en="click for details">cliquez pour les détails</span>
+        <div class="details">
+          <p data-fr="Je m'entraîne sur Linux en ligne de commande et sur des plateformes comme TryHackMe, Hack The Box ou Bandit - OverTheWire pour comprendre l'administration système et les fondamentaux de la cybersécurité." data-en="I train on Linux command line and on platforms such as TryHackMe, Hack The Box and Bandit - OverTheWire to understand system administration and cybersecurity fundamentals.">Je m'entraîne sur Linux en ligne de commande et sur des plateformes comme TryHackMe, Hack The Box ou Bandit - OverTheWire pour comprendre l'administration système et les fondamentaux de la cybersécurité.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== DIPLOMES / CERTIFICATIONS ===== -->
+  <section id="diplomes">
+    <h2 data-fr="Diplômes & Certifications" data-en="Degrees & Certifications">Diplômes & Certifications</h2>
+    <div class="cards">
+      <div class="card"><span data-fr="Brevet des collèges" data-en="Middle school certificate (Brevet des collèges)">Brevet des collèges</span> <br /><span data-fr="Mention assez bien" data-en="With honors (Fairly good)">Mention assez bien</span></div>
+      <div class="card"><span data-fr="Baccalauréat général" data-en="General high school diploma (Baccalauréat)">Baccalauréat général</span> <br /><span data-fr="Mention assez bien" data-en="With honors (Fairly good)">Mention assez bien</span></div>
+      <div class="card"><span data-fr="BUT Réseau & Télécommunication" data-en="Network & Telecommunications Bachelor's degree (BUT)">BUT Réseau & Télécommunication</span> <br /><span data-fr="En cours ..." data-en="In progress ...">En cours ...</span></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <h2 data-fr="Contact" data-en="Contact">Contact</h2>
+    <p> <span data-fr="Email :" data-en="Email:">Email :</span> <a href="mailto:clement.sabathiercouffignal@gmail.com">clement.sabathiercouffignal@gmail.com</a></p>
+    <p> <span data-fr="LinkedIn :" data-en="LinkedIn:">LinkedIn :</span> <a href="https://www.linkedin.com/in/cl%C3%A9ment-sabathier-couffignal-490550444/">Mon profil LinkedIn</a></p>
+    <p> <span data-fr="GitHub :" data-en="GitHub:">GitHub :</span> <a href="https://github.com/ID-san">github.com/ID-san</a></p>
+  </section>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer>
+    <p><span data-fr="© 2026 Clément Sabathier-Couffignal - Tous droits réservés" data-en="© 2026 Clément Sabathier-Couffignal - All rights reserved">© 2026 Clément Sabathier-Couffignal - Tous droits réservés</span></p>
+  </footer>
+
+  <!-- ===== CHANGEMENT DE LANGUE ===== -->
+  <script>
+    let lang = "fr";
+
+    function toggleLang() {
+      lang = (lang === "fr") ? "en" : "fr";
+      document.documentElement.lang = lang;
+      document.getElementById("lang-btn").textContent = (lang === "fr") ? "EN" : "FR";
+      document.querySelectorAll("[data-fr]").forEach(el => {
+        el.innerHTML = el.getAttribute(lang === "fr" ? "data-fr" : "data-en");
+      });
+    }
+  </script>
+
+</body>
+</html>
